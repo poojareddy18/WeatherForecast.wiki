@@ -30,3 +30,12 @@ we have considered two input text fields which takes city and zipcode as input a
 
 
 ### Output screenshots:
+
+### References:
+https://getbootstrap.com/
+
+https://openweathermap.org/api
+
+https://www.w3schools.com/
+
+https://angular.io/
