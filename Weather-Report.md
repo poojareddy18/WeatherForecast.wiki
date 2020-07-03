@@ -27,6 +27,19 @@ we have considered two input text fields which takes city and zipcode as input a
 ### Implementation:
 ### code:
 
+![image](https://user-images.githubusercontent.com/60166586/86497563-c1cd3400-bd47-11ea-8ab1-5b3658b1e001.png)
+
+![image](https://user-images.githubusercontent.com/60166586/86497572-c98cd880-bd47-11ea-95ae-74ebc52ac270.png)
+
+![image](https://user-images.githubusercontent.com/60166586/86497600-f3de9600-bd47-11ea-83e2-efea91fbb5a9.png)
+
+![image](https://user-images.githubusercontent.com/60166586/86497610-fb9e3a80-bd47-11ea-8848-04374018e010.png)
+
+![image](https://user-images.githubusercontent.com/60166586/86497624-035ddf00-bd48-11ea-8ccf-16818e7929a5.png)
+
+![image](https://user-images.githubusercontent.com/60166586/86497640-12dd2800-bd48-11ea-97ac-65522131836d.png)
+
+![image](https://user-images.githubusercontent.com/60166586/86497648-18d30900-bd48-11ea-9b00-c31133749704.png)
 
 
 ### Output screenshots:
